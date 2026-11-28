@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#11151b" />
+  <meta name="description" content="A free push-up adventure. Every rep powers your hero." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Rep Rally — Push-Up Adventure</title>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Rep Rally home"><span class="brand-mark">R</span><span>REP RALLY</span></a>
+      <div class="free-pill"><span></span> FREE FOREVER</div>
+    </header>
+
+    <section id="home-screen" class="screen home-screen">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR REPS. YOUR ADVENTURE.</p>
+        <h1>Power up<br />with every <em>rep.</em></h1>
+        <p class="intro">Real push-ups fuel your hero. Take on monsters, get stronger, and keep every adventure unlocked.</p>
+      </div>
+
+      <article class="battle-card">
+        <div class="battle-art" aria-hidden="true">
+          <div class="sun-glow"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+          <div class="boss-figure"><span class="horn horn-left"></span><span class="horn horn-right"></span><span class="boss-eye eye-left"></span><span class="boss-eye eye-right"></span><span class="boss-mouth"></span></div>
+          <div class="hero-figure"><span class="hero-head"></span><span class="hero-body"></span><span class="hero-sword">✦</span></div>
+          <span class="art-label">WORLD 1 · ASHEN PASS</span>
+        </div>
+        <div class="battle-info">
+          <div><p class="eyebrow">NEXT BOSS</p><h2>Grumble the Cave Rat</h2><p class="muted">A little grit goes a long way.</p></div>
+          <div class="boss-level">LVL<br /><b>01</b></div>
+        </div>
+        <div class="boss-preview"><span>YOUR POWER</span><div class="boss-track"><i></i></div><span>0 / 12 REPS</span></div>
+        <button id="start-fight" class="primary-button">START BOSS FIGHT <span>→</span></button>
+        <p class="free-note">No subscription. No ads. No purchases. Just play.</p>
+      </article>
+
+      <section class="stats-grid" aria-label="Your progress">
+        <div class="stat-card"><span class="stat-icon">⚡</span><div><strong id="total-reps">0</strong><small>TOTAL REPS</small></div></div>
+        <div class="stat-card"><span class="stat-icon">🏆</span><div><strong id="bosses-defeated">0</strong><small>BOSSES BEATEN</small></div></div>
+        <div class="stat-card"><span class="stat-icon">🔥</span><div><strong id="day-streak">0</strong><small>DAY STREAK</small></div></div>
+      </section>
+      <footer class="home-footer">Built for your effort. Every feature stays free.</footer>
+    </section>
+
+    <section id="fight-screen" class="screen fight-screen hidden" aria-label="Boss fight">
+      <div class="fight-top"><button id="back-home" class="icon-button" aria-label="Back to home">←</button><div><p class="eyebrow">WORLD 1 · BOSS 1</p><h2>Grumble the Cave Rat</h2></div><span class="fight-level">LVL 01</span></div>
+      <div class="arena">
+        <div class="arena-sky"></div>
+        <div class="arena-boss"><span class="arena-horn left"></span><span class="arena-horn right"></span><span class="arena-eyes"></span><span class="arena-teeth">⌁</span></div>
+        <div class="boss-hud"><div class="boss-name"><span>🐀</span> GRUMBLE <b id="boss-hp-label">12 HP</b></div><div class="hp-track"><i id="boss-hp-bar"></i></div></div>
+        <div class="arena-hero">🛡️</div>
+        <div class="fight-banner" id="fight-banner">READY WHEN YOU ARE</div>
+      </div>
+      <div class="fight-body">
+        <div class="rep-counter"><strong id="rep-count">0</strong><span>REPS</span></div>
+        <p id="camera-status" class="camera-status">Set your phone down so your whole body is in view.</p>
+        <div id="camera-box" class="camera-box"><video id="camera-video" playsinline muted></video><canvas id="camera-canvas"></canvas><div class="camera-placeholder" id="camera-placeholder"><span>◎</span><b>Camera preview</b><small>Your video stays on this device.</small></div></div>
+        <button id="camera-start" class="primary-button">TURN ON CAMERA <span>↗</span></button>
+        <button id="demo-rep" class="secondary-button">Try a demo rep</button>
+        <p class="camera-tip">Place your phone on the floor, a little to your side. Keep your shoulders, hips and hands visible.</p>
+        <button id="finish-fight" class="text-button hidden">Finish this session</button>
+      </div>
+    </section>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

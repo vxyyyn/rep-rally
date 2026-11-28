@@ -1,0 +1,11 @@
+{
+  "name": "Rep Rally — Push-Up Adventure",
+  "short_name": "Rep Rally",
+  "description": "A free push-up adventure. Every rep powers your hero.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11151b",
+  "theme_color": "#11151b",
+  "orientation": "portrait",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
